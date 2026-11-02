@@ -1,0 +1,68 @@
+name: BlackRock API Plans
+specification: API Commons Plans
+specificationVersion: '0.1'
+schema: https://raw.githubusercontent.com/api-evangelist/interface-research/main/schema/api-commons.yml#/$defs/Plans
+provider: BlackRock
+providerId: blackrock
+created: '2026-05-04'
+# Provenance stamped 2026-08-11: this artifact was written by the API Evangelist
+# bulk sweep dated 2026-05-04, not harvested from the provider. See roadmap#35.
+method: generated
+modified: '2026-05-05'
+reconciled: false
+tags:
+  - Asset Management
+  - Finance
+  - FinTech
+  - Investment Management
+  - Portfolio Management
+  - Risk Analytics
+description: BlackRock's primary technology offering, Aladdin (and eFront for alternatives), is sold
+  as an enterprise platform under negotiated, multi-year contracts; pricing is not published on the
+  public BlackRock or Aladdin websites. There is no self-serve developer plan. This artifact is a
+  placeholder until a publicly listed offering is identified.
+sources:
+  - https://www.blackrock.com/aladdin
+notes: Aladdin / eFront commercial terms are contact-sales only; no public per-call or per-seat
+  rate card. Reconcile against an active contract.
+plans:
+  - id: blackrock-aladdin-enterprise
+    name: Aladdin Enterprise (Contact Sales)
+    type: enterprise
+    description: Custom-negotiated subscription to the Aladdin investment management platform and
+      its API surfaces (Aladdin Studio, Aladdin Provider, eFront).
+    entries:
+      - label: Aladdin platform subscription
+        name: aladdin_subscription
+        type: subscription
+        metric: varies
+        limit: -1
+        timeFrame: year
+        geo: global
+        unit: 1
+        price: contact sales
+        userMultiplied: false
+    elements:
+      - name: Aladdin Studio APIs
+      - name: Aladdin Provider connectivity
+      - name: eFront alternatives platform
+      - name: Custom SLA and dedicated success team
+maintainers:
+  - FN: Kin Lane
+    email: kin@apievangelist.com
+x-canonical:
+  generated: '2026-11-01'
+  vocabulary: engine/economics/plans-canonical.yml
+  models:
+  - subscription
+  units:
+  - negotiated
+  plans:
+  - name: Aladdin Enterprise (Contact Sales)
+    access: enterprise
+    model: subscription
+    model_how: derived
+    units:
+    - negotiated
+    periods:
+    - year
