@@ -5,14 +5,29 @@ artifacts:
   agentic-access/blackrock-agentic-access.yml:
     method: generated
     evidence: declared in the artifact
+  ai-preferences/blackrock-ai-preferences.yml:
+    method: harvested
+    evidence: declared in the artifact
   authentication/blackrock-authentication.yml:
     method: derived
     evidence: declared in the artifact
+  certification/observations-2026-11-11.jsonl:
+    method: unknown
+    evidence: no authorship recorded
+  certification/status.yml:
+    method: unknown
+    evidence: no authorship recorded
   conformance/blackrock-conformance.yml:
     method: derived
     evidence: declared in the artifact
+  data-license/blackrock-data-license.yml:
+    method: harvested
+    evidence: declared in the artifact
   data-model/blackrock-data-model.yml:
     method: derived
+    evidence: declared in the artifact
+  eligibility/blackrock-eligibility.yml:
+    method: harvested
     evidence: declared in the artifact
   errors/blackrock-problem-types.yml:
     method: derived
@@ -33,6 +48,9 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   heartbeat/2026-11-06.yml:
+    method: unknown
+    evidence: no authorship recorded
+  heartbeat/2026-11-13.yml:
     method: unknown
     evidence: no authorship recorded
   hosts/blackrock-hosts.yml:
@@ -62,7 +80,7 @@ artifacts:
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-11-02T082323.yml:
+  kin/checks-2026-11-06T143934.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -126,6 +144,9 @@ artifacts:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-11-02T082323.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-11-06T143934.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   mcp/blackrock-mcp.yml:
@@ -203,6 +224,9 @@ artifacts:
   press/2026-05-25-05-blackrock-global-infrastructure-partners-microsoft-and.md:
     method: unknown
     evidence: no authorship recorded
+  privacy/blackrock-privacy-policy.yml:
+    method: harvested
+    evidence: declared in the artifact
   rate-limits/blackrock-rate-limits.yml:
     method: generated
     evidence: declared in the artifact
@@ -238,6 +262,9 @@ artifacts:
     evidence: no authorship recorded
   sla/blackrock-sla.yml:
     method: generated
+    evidence: declared in the artifact
+  terms/blackrock-terms-of-service.yml:
+    method: harvested
     evidence: declared in the artifact
   vendors/blackrock-vendors.yml:
     method: unknown
